@@ -1751,7 +1751,7 @@ function drawSpectrum(){
   }
   pr.peaks.forEach(shift=>{
     const λSt=1e7/(ν0-shift),λAS=1e7/(ν0+shift);
-    html+=`<div class="output-box amber"><div class="output-label">Shift ${shift} cm⁻¹</div><div class="output-value">${λSt.toFixed(2)}<span class="unit">nm (S)</span></div><div class="output-desc">aS: ${λAS.toFixed(2)} nm</div></div>`;
+    html+=`<div class="output-box amber"><div class="output-label">Raman Shift</div><div class="output-value">${shift}<span class="unit">cm⁻¹</span></div><div class="output-desc">S: ${λSt.toFixed(2)} nm &nbsp;·&nbsp; aS: ${λAS.toFixed(2)} nm</div></div>`;
   });
   row.innerHTML=html;
 }
